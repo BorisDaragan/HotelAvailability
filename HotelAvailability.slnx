@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HotelAvailability.Tests/HotelAvailability.Tests.csproj" Id="5a586e01-ebf7-426e-b954-310a6d08a01d" />
+  <Project Path="HotelAvailability/HotelAvailability.csproj" />
+</Solution>
